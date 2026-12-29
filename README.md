@@ -1,6 +1,6 @@
 # muhammadnaqvi.com
 
-My personal site: who I am, where I've worked, and what I'm building.
+My personal site: Committed to building technology that creates real value.
 
 **Live:** [muhammadnaqvi.com](https://www.muhammadnaqvi.com/)
 
