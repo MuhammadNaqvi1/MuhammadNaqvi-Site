@@ -1,5 +1,3 @@
-# muhammadnaqvi.com
-
 My personal site
 
 **Live:** [muhammadnaqvi.com](https://www.muhammadnaqvi.com/)
